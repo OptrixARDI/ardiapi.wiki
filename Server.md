@@ -18,7 +18,7 @@ The **Server** class manages the connection and information about an ARDI server
 |**server**|The host name of the ARDI server|None|
 |**webport**|The port the ARDI server is hosted on|80|
 |**site**|The name of the sub-site to use|default|
-|**contexts**|A list of [[Context|Context]] objects describing the available contexts. These will not be available until [[Server_Connect|Connect]] is called.|[]|
+|**contexts**|A list of [Context] objects describing the available contexts. These will not be available until [Connect](Server_Connect) is called.|[]|
 
 
 
